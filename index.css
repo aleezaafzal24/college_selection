@@ -1,0 +1,24 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+html, body {
+    min-height: 100vh;
+}
+body{
+    font-family: 'Poppins', sans-serif;
+    background-color: rgba(6, 235, 94, 0.822);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 0;
+}
+.afcs{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    gap: 0.5rem;
+}
