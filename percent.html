@@ -5,46 +5,35 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Document</title>
+    <link rel="stylesheet" href="./index.css">
 </head>
 
 <body>
 
     <script>
-        var percentage = prompt(" please Enter your percentage of 9 grade tp select the collage for your self:");
-        if (percentage >= 90)
-    {
-        console.log("you can select any collage you want");
-        alert(" unbelivable. congratulations  🤩!.  you can select any collage you want");
-    }
-   else if (percentage >=80 )
-   {
-    console.log("you can select any collage except high collage of the pakistan");
-      alert(" congratulations 🥹! very good marks .  you can select any collage except high collage of the pakistan");}
-   else if(percentage <=80 && percentage >=70)
-   {
-    console.log("you can select collages like S.M art and science collage , etc");
-     alert(" good ! .  you can select collages like S.M art and science collage , etc");
-   
-   }
-   else if(percentage <=70 && percentage >=60)
-   {
-    console.log("you can select collages like bahria collage karim campus  , etc");
-     alert(" not bad ! .  you can select collages like bahria collage karim campus  , etc");
-   
-   }
-   else if(percentage <=60 && percentage >=51)
-   {
-    console.log("you can select xyz collage .");
-     alert(" you can select xyz collage .");
-   }
-   else(percentage >=0 && percentage <=50)
-   {
-    console.log("sorry you are not eligible for any collage");
-     alert("  beta ja kr parhai karo . 😟sorry you are not eligible for any collage");
-   }
-   
-   
-   </script>
+        var percentage = +prompt("Please enter your percentage of 9th grade to select the college for yourself:");
+        
+
+        if (percentage >= 90) {
+            console.log("you can select any college you want");
+            alert("unbelievable congratulations 🤩! You can select any college you want.");
+        } else if (percentage >= 80) {
+            console.log("you can select any college except the top colleges of Pakistan");
+            alert("congratulations 🥹! Very good marks. You can select any college except the top colleges of Pakistan.");
+        } else if (percentage >= 70) {
+            console.log("you can select colleges like S.M. Arts and Science College, etc.");
+            alert("Good! You can select colleges like S.M. Arts and Science College, etc.");
+        } else if (percentage >= 60) {
+            console.log("you can select colleges like Bahria College Karachi Campus, etc.");
+            alert("Not bad! You can select colleges like Bahria College Karim Campus, etc.");
+        } else if (percentage >= 51) {
+            console.log("you can select XYZ college.");
+            alert("You can select XYZ college.");
+        } else {
+            console.log("sorry you are not eligible for any college");
+            alert("Beta jee, ja kar parhai karo. 😟 maa bap ka pesa zaya na karo. you are not eligible for any college. study hard!");
+        }
+    </script>
 </body>
 
 </html>
